@@ -22,17 +22,9 @@ export default function IosInstallBanner() {
     setIsIos(isAppleIos);
   }, []);
 
-  // If already opened in standalone mode, show subtle indicator or nothing
+  // If already opened in standalone mode, do not show any banner
   if (isStandalone) {
-    return (
-      <div className="bg-emerald-950/80 border-b border-emerald-500/30 px-3 py-1.5 flex items-center justify-between text-xs text-emerald-300">
-        <div className="flex items-center gap-1.5">
-          <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />
-          <span>Đang mở ở chế độ <b>PWA Standalone (App Mobile)</b></span>
-        </div>
-        <span className="text-[10px] bg-emerald-500/20 px-2 py-0.5 rounded-full font-mono">No Safari Bar</span>
-      </div>
-    );
+    return null;
   }
 
   if (isDismissed) {
